@@ -15,7 +15,7 @@ Os acessos são fixos no código para demonstração. A redefinição de senha s
 
 ## Fluxos disponíveis
 
-- Catálogo de eventos, busca, filtros, detalhes, criação, edição e cancelamento.
+- Catálogo de eventos, busca, filtros, detalhes, criação, edição e cancelamento; login amostral e criação de perfil local.
 - Inscrição com limite de vagas; cancelamento de inscrição e promoção da próxima pessoa na lista de espera.
 - Comprovante com QR Code, leitura pela câmera ou código digitado e confirmação de presença.
 - Emissão de certificado após o check-in, com hash SHA-256, impressão em PDF e consulta pública pelo código.

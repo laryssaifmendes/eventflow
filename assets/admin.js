@@ -2,11 +2,12 @@ window.renderAdmin = function renderAdmin() {
   const today = dateAfter(0);
   const available = events.filter(event => event.status === 'published');
   const upcoming = available.filter(event => event.date >= today);
-  const totalRegistrations = registrations.length;
-  const totalPresent = registrations.filter(registration => checked(registration.id)).length;
+  const activeRegistrations = registrations.filter(registration => registration.status !== 'cancelled');
+  const totalRegistrations = activeRegistrations.length;
+  const totalPresent = activeRegistrations.filter(registration => checked(registration.id)).length;
   const attendanceRate = totalRegistrations ? Math.round(totalPresent / totalRegistrations * 100) : 0;
   const eventStats = events.map(event => {
-    const enrolled = registrations.filter(registration => registration.eventId === event.id);
+    const enrolled = registrations.filter(registration => registration.eventId === event.id && registration.status !== 'cancelled');
     const present = enrolled.filter(registration => checked(registration.id)).length;
     return { event, enrolled: enrolled.length, present, rate: enrolled.length ? Math.round(present / enrolled.length * 100) : 0 };
   });
