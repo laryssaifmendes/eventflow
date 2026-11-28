@@ -1,0 +1,36 @@
+/* Login, administração e tema escuro do EventFlow */
+[hidden]{display:none!important}
+.login-screen{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(380px,.95fr);background:#fff}
+.login-decoration{position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;min-height:100vh;padding:38px 7vw 70px;background:linear-gradient(145deg,#313d91,#5966ce 60%,#7980d5);color:#fff}
+.login-brand{position:relative;z-index:1;color:#fff;margin:0;padding:0}
+.login-brand .brand-name{color:#fff}
+.login-copy{position:relative;z-index:1;max-width:580px;margin:auto 0}
+.login-copy .eyebrow{color:#d9dcff}
+.login-copy h1{font:700 clamp(34px,4vw,58px)/1.12 Manrope,sans-serif;letter-spacing:-2px;margin:17px 0}
+.login-copy p{max-width:440px;color:#e0e3ff;font-size:15px;line-height:1.7}
+.login-orbit{position:absolute;border:1px solid #ffffff2c;border-radius:50%;pointer-events:none}
+.orbit-one{width:420px;height:420px;right:-150px;top:15%}.orbit-two{width:280px;height:280px;right:-80px;top:24%}
+.login-panel{display:grid;place-items:center;padding:40px 24px;background:#f8f9fd}
+.login-card{width:min(100%,400px);padding:34px;border:1px solid #eaecf4;border-radius:18px;background:#fff;box-shadow:0 18px 60px #26315e12}
+.login-card h2{margin:8px 0;color:#262b40;font:700 25px Manrope,sans-serif;letter-spacing:-.7px}
+.login-card>p{margin:0 0 22px;color:#8b91a2;font-size:12px}
+.login-card .field{margin:14px 0;color:#565d73;font-size:11px}
+.login-card .field input{height:43px;margin-top:3px;border-color:#e2e5ee;border-radius:8px;font-size:12px}
+.login-submit{width:100%;height:44px;margin-top:8px;font-size:12px}
+.demo-access{margin-top:20px;padding:13px 14px;border:1px solid #e7e9f2;border-radius:9px;background:#f8f9fc;color:#60677b;font-size:10px;line-height:1.75}
+.demo-access strong{color:#3e465f}.demo-access p{margin:7px 0 0}.login-card>small{display:block;margin-top:13px;color:#9a9faf;font-size:9px;line-height:1.5}
+.login-error{padding:9px 10px!important;margin:10px 0!important;border-radius:7px;background:#fff0ef;color:#b5544b!important;font-size:11px!important}
+.top-actions .theme-toggle,.top-actions .logout-button{width:30px;height:30px;border-radius:8px;color:#6e7487;font-size:17px}
+.top-actions .theme-toggle:hover,.top-actions .logout-button:hover{background:#f0f1f8}
+.admin-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.admin-search{width:min(370px,48%);height:34px;padding:0 8px}
+.admin-search input{font-size:10px}
+.auth-code{padding:5px 7px;border:1px solid #e8eaf1;border-radius:6px;background:#f7f8fc;color:#434e97;font:700 10px monospace;white-space:nowrap}
+.status-revoked{background:#fff0ef;color:#b9564d}
+.demo-warning{margin:12px 0;color:#9298a8;font-size:10px;line-height:1.6}
+.dark-mode{--ink:#e7e9f2;--muted:#a6acc0;--line:#34394d;--paper:#202436;--canvas:#171a27;--violet:#7882e3;--violet-dark:#6670d3;--violet-pale:#292d48;color-scheme:dark}
+.dark-mode .sidebar,.dark-mode .topbar,.dark-mode .profile-switch,.dark-mode .stat-card,.dark-mode .event-card,.dark-mode .agenda-list,.dark-mode .empty-inline,.dark-mode .tip-card,.dark-mode .filter-bar,.dark-mode .empty-state,.dark-mode .registration-card,.dark-mode .certificate-card,.dark-mode .table-panel,.dark-mode .scanner-panel,.dark-mode .attendees-panel,.dark-mode .faq-list,.dark-mode .help-contact,.dark-mode .modal,.dark-mode .result-count,.dark-mode .search-field,.dark-mode .large-empty{background:#202436;color:#e7e9f2;border-color:#34394d}
+.dark-mode .login-panel{background:#171a27}.dark-mode .login-card{background:#202436;border-color:#34394d}.dark-mode .login-card h2,.dark-mode .profile-meta strong,.dark-mode .section-heading h2,.dark-mode .table-heading h2,.dark-mode .attendees-heading h2,.dark-mode .help-section-head h2,.dark-mode .event-card-heading h3,.dark-mode .agenda-info strong,.dark-mode .registration-main h3,.dark-mode .certificate-info h3,.dark-mode .modal-title,.dark-mode .detail-facts strong,.dark-mode .tip-card strong{color:#e7e9f2}
+.dark-mode .nav-link{color:#b0b6c8}.dark-mode .nav-link:hover,.dark-mode .nav-link.active{background:#2b3049;color:#c6cbff}.dark-mode .workspace-label,.dark-mode .today-label,.dark-mode .breadcrumbs,.dark-mode .welcome-subtitle,.dark-mode .stat-label,.dark-mode .stat-foot,.dark-mode .event-meta,.dark-mode .event-card-description,.dark-mode .agenda-info span,.dark-mode .registration-main .event-meta,.dark-mode .certificate-info p,.dark-mode .table-heading p,.dark-mode td,.dark-mode .faq-item>p,.dark-mode .help-contact p{color:#a4abc0}
+.dark-mode .button-outline,.dark-mode .button-plain,.dark-mode .nav-count,.dark-mode .filter-chip{background:#292e42;border-color:#3a4058;color:#c0c5d6}.dark-mode .field input,.dark-mode .field select,.dark-mode .field textarea,.dark-mode .manual-code-field input,.dark-mode .small-search,.dark-mode .search-field input,.dark-mode .help-search input{background:#1b1f2e;color:#e7e9f2;border-color:#3b4056}.dark-mode .table-event strong,.dark-mode .attendee-name strong{color:#e0e3ed}.dark-mode .table-event small,.dark-mode .attendee-name small{color:#a4abc0}.dark-mode .faq-item{border-color:#34394d}.dark-mode .modal-backdrop{background:#080a14b8}.dark-mode .auth-code{background:#292e42;border-color:#424862;color:#c6cbff}
+@media(max-width:760px){.login-screen{grid-template-columns:1fr}.login-decoration{min-height:240px;padding:22px 24px}.login-copy{margin:35px 0 0}.login-copy h1{font-size:30px;letter-spacing:-1px}.login-copy p{font-size:12px}.login-panel{padding:24px 15px}.login-card{padding:25px 20px}.admin-stats{grid-template-columns:1fr}.admin-search{width:100%;max-width:none}.table-heading{align-items:flex-start;flex-direction:column;gap:12px}}

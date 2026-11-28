@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8fc" />
+  <meta name="description" content="EventFlow — descubra eventos acadêmicos, faça sua inscrição e acompanhe seus certificados." />
+  <title>EventFlow — Eventos acadêmicos em um só lugar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="assets/theme.css" />
+  <link rel="stylesheet" href="assets/admin.css" />
+  <link rel="stylesheet" href="assets/ers.css" />
+</head>
+<body>
+  <section class="login-screen" id="login-screen" hidden>
+    <div class="login-decoration"><a class="brand login-brand" href="#" aria-label="EventFlow"><span class="brand-mark">e<span>f</span></span><span class="brand-name">eventflow<span class="brand-dot">.</span></span></a><div class="login-copy"><span class="eyebrow">EVENTFLOW · EVENTOS ACADÊMICOS</span><h1>Ideias que aproximam.<br />Experiências que ficam.</h1><p>Gerencie eventos, inscrições e certificados em um único espaço.</p></div><span class="login-orbit orbit-one"></span><span class="login-orbit orbit-two"></span></div>
+    <div class="login-panel"><form id="login-form" class="login-card"><div class="eyebrow">BEM-VINDO DE VOLTA</div><h2>Entrar na plataforma</h2><p>Acesse sua conta de demonstração.</p><label class="field">E-mail<input name="email" type="email" required autocomplete="username" placeholder="voce@exemplo.com" /></label><label class="field">Senha<input name="password" type="password" required autocomplete="current-password" placeholder="Sua senha" /></label><p class="login-error" id="login-error" role="alert" hidden></p><button class="button button-primary login-submit" type="submit">Entrar <span>→</span></button><div class="login-links"><button type="button" class="text-button" data-action="forgot-password">Esqueci minha senha</button><button type="button" class="text-button" data-action="open-public-validation">Validar certificado</button></div><div class="demo-access"><strong>Acessos de demonstração</strong><p><b>Admin:</b> admin@eventflow.demo<br /><b>Senha:</b> Admin2026!</p><p><b>Participante:</b> marina@eventflow.demo<br /><b>Senha:</b> Marina2026!</p></div><small>Protótipo local: as credenciais são de demonstração e não protegem dados reais.</small></form></div>
+  </section>
+  <div class="app-shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="EventFlow, início"><span class="brand-mark">e<span>f</span></span><span class="brand-name">eventflow<span class="brand-dot">.</span></span></a>
+      <div class="workspace-label">ESPAÇO DE TRABALHO</div>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <button class="nav-link active" data-page="inicio"><span class="nav-icon">⌂</span>Visão geral</button>
+        <button class="nav-link" data-page="eventos"><span class="nav-icon">▦</span>Explorar eventos<span class="nav-count" id="nav-event-count">6</span></button>
+        <button class="nav-link" data-page="inscricoes"><span class="nav-icon">▤</span>Minhas inscrições</button>
+        <button class="nav-link" data-page="certificados"><span class="nav-icon">♧</span>Certificados</button>
+        <div class="nav-separator"></div>
+        <div class="workspace-label admin-label">ORGANIZAÇÃO</div>
+        <button class="nav-link organizer-link" data-page="gestao"><span class="nav-icon">◫</span>Gerenciar eventos</button>
+        <button class="nav-link organizer-link" data-page="checkin"><span class="nav-icon">⌗</span>Credenciamento</button>
+        <button class="nav-link organizer-link" data-page="relatorios"><span class="nav-icon">▥</span>Relatórios</button>
+        <button class="nav-link admin-only" data-page="admin"><span class="nav-icon">⌘</span>Administração</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-link" data-page="ajuda"><span class="nav-icon">?</span>Central de ajuda</button>
+        <button class="nav-link" data-action="open-public-validation"><span class="nav-icon">✓</span>Validar certificado</button>
+        <div class="sidebar-card"><div class="help-orb">✦</div><strong>Organize com<br />tranquilidade</strong><p>Deixe a parte burocrática com a gente.</p><button class="text-button" data-page="ajuda">Como funciona <span>↗</span></button></div>
+        <button class="profile-switch" id="profile-switch" aria-label="Alternar perfil"><span class="avatar" id="user-avatar">M</span><span class="profile-meta"><strong id="user-name">Marina Costa</strong><small id="user-role">Participante</small></span><span class="profile-chevron">⌄</span></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="mobile-menu" aria-label="Abrir menu">☰</button>
+        <div class="breadcrumbs"><span>EventFlow</span><span class="crumb-slash">/</span><strong id="crumb-current">Visão geral</strong></div>
+        <div class="top-actions"><span class="today-label" id="today-label"></span><button class="icon-button theme-toggle" id="theme-toggle" aria-label="Ativar tema escuro" title="Alternar tema">☾</button><button class="icon-button notification-button" id="notification-button" aria-label="Notificações">♧<i></i></button><button class="icon-button logout-button" id="logout-button" aria-label="Sair" title="Sair">↪</button><button class="top-avatar" id="top-avatar" aria-label="Perfil">M</button></div>
+      </header>
+      <div class="page-wrap">
+        <section class="page active-page" id="page-inicio"></section>
+        <section class="page" id="page-eventos"></section>
+        <section class="page" id="page-inscricoes"></section>
+        <section class="page" id="page-certificados"></section>
+        <section class="page" id="page-gestao"></section>
+        <section class="page" id="page-checkin"></section>
+        <section class="page" id="page-relatorios"></section>
+        <section class="page" id="page-ajuda"></section>
+        <section class="page" id="page-admin"></section>
+      </div>
+    </main>
+  </div>
+  <section class="public-validation" id="public-validation" hidden>
+    <div class="public-validation-card"><a class="brand" href="#inicio"><span class="brand-mark">e<span>f</span></span><span class="brand-name">eventflow<span class="brand-dot">.</span></span></a><span class="eyebrow">CONSULTA PÚBLICA</span><h1>Validar certificado</h1><p>Informe o código de autenticação impresso no certificado para consultar sua situação.</p><form id="public-validation-form"><label class="field">Código do certificado<input id="public-code" name="code" required autocomplete="off" placeholder="EF-... ou hash SHA-256" /></label><button class="button button-primary" type="submit">Verificar autenticidade</button></form><div id="public-validation-result" aria-live="polite"></div><p class="demo-warning">Esta demonstração consulta certificados salvos neste navegador. A validação pública real requer uma API online.</p><button type="button" class="button button-outline" data-action="close-public-validation">Voltar</button></div>
+  </section>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <script src="script.js"></script>
+  <script src="assets/admin.js"></script>
+  <script src="assets/ers.js"></script>
+</body>
+</html>
